@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    {
+      "source": "/img/:path*",
+      "destination": "https://ikoafvxeiojiopvlqbgt.supabase.co/storage/v1/object/public/foto/:path*"
+    }
+  ],
+  "trailingSlash": false
+}
